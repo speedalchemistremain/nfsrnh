@@ -1,0 +1,73 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing & Linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.notifier
+*.pem
+*.key
+*.secret
+
+# Data Storage (keep directory structure via .gitkeep)
+data/nautilus_catalog/*
+!data/nautilus_catalog/.gitkeep
+data/analytics_lake/*
+!data/analytics_lake/.gitkeep
+data/research_reports/*
+infra/postgres_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend / Node
+node_modules/
+.next/
+out/
+.pnpm-store/
+test-results/
+playwright-report/
+
+# Scratch & Tooling
+patch*.py
+recovered_compose.txt
+.ua/
+
+graphify-out/*.json
+
+# Local scratch files (never committed)
+scratch/
+.claude/settings.local.json
+.claude/worktrees/
+
+# Migration bundle for the workstation move: holds secrets and a DB dump, never commit
+safe_move/
+
+# Unsloth writes compiled kernels to the working directory when training (A7.4)
+unsloth_compiled_cache/
+graphify-out/20[0-9][0-9]-*/
+graphify-out/.graphify_labels.json.sig
+
+# remediation R7.6
+graphify-out/cache/
+apps/web/tsconfig.tsbuildinfo
